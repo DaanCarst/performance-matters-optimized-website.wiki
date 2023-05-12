@@ -39,7 +39,7 @@ Wij hebben als groep elkaar ook vaak feedback gegeven op de pagina's die wij heb
                     /assets/wettelijk.avif 1024w"/>
                 <source srcset="/assets/wettelijk-small-crop.avif 2x,
                 /assets/wettelijk-small-crop.avif 1x" />
-                <img id="wide-img" src="/assets/wettelijk.avif" 
+                <img loading="lazy" id="wide-img" src="/assets/wettelijk.avif" 
                 alt="Beeldje van wettelijkheid"/>
 </picture>
 ```
